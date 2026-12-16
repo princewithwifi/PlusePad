@@ -84,7 +84,7 @@ pc/                               Python 3 daemon -- creates the virtual gamepad
 
 ## Releases
 
-Downloads live on the [GitHub Releases](https://github.com/Prince000101/PlusePad/releases) page.  Which file you need:
+Downloads live on the [GitHub Releases](https://github.com/princewithwifi/PlusePad/releases) page.  Which file you need:
 
 | File | What it is |
 |------|------------|
